@@ -5,8 +5,10 @@
 cmake_minimum_required(VERSION 3.16..3.20)
 project(libendian)
 
-include(RttrBoostCfg)
-find_package(Boost 1.64.0 REQUIRED)
+if(NOT TARGET Boost::boost)
+  include(RttrBoostCfg)
+  find_package(Boost 1.64.0 REQUIRED)
+endif()
 
 include(EnableWarnings)
 
