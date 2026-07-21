@@ -1,12 +1,12 @@
-# Copyright (C) 2005 - 2025 Settlers Freaks <sf-team at siedler25.org>
+# Copyright (C) 2005 - 2026 Settlers Freaks <sf-team at siedler25.org>
 #
 # SPDX-License-Identifier: GPL-2.0-or-later
 
-cmake_minimum_required(VERSION 3.16..3.20)
+cmake_minimum_required(VERSION 3.16..3.31)
 project(libendian)
 
 include(RttrBoostCfg)
-find_package(Boost 1.64.0 REQUIRED)
+find_package(Boost 1.71 REQUIRED)
 
 include(EnableWarnings)
 
