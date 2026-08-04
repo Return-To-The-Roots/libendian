@@ -2,7 +2,7 @@
 #
 # SPDX-License-Identifier: GPL-2.0-or-later
 
-cmake_minimum_required(VERSION 3.16..3.31)
+cmake_minimum_required(VERSION 3.16...3.31)
 project(libendian)
 
 include(RttrBoostCfg)
